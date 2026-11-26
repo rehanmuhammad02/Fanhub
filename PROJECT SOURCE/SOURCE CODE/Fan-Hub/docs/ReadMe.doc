@@ -1,0 +1,36 @@
+{\rtf1\ansi\deff0
+{\fonttbl{\f0 Aptos;}{\f1 Aptos Display;}}
+\paperw12240\paperh15840\margl1120\margr1120\margt1050\margb1050
+\qc\f1\fs40\b Fan Hub Plus ReadMe\par
+\fs24 End to End Fandom Universe Web Application\par
+\fs20\i Live deployment, reviewer access, and installation guide\i0\par\par
+\ql\f0\fs21
+\par\f1\fs28\b Live Website\b0\f0\fs21\par
+Website URL: https://tech360-fanhub.runasp.net/\par
+\par\f1\fs28\b Evaluation Credentials\b0\f0\fs21\par
+Administrator | Email: fanhub@gmail.com | Password: fanhub12345\par
+Member | Email: review.member.1790404528@example.test | Password: eplqb6exgmo7gke7gfPoa0mlIEs\par
+Keep these credentials private and change them after assessment if the site remains publicly accessible.\par
+\par\f1\fs28\b How to Review the Application\b0\f0\fs21\par
+Open the live website URL in a modern browser.\par
+Browse categories, use search, filters, sorting, media cards, events, showcase, resources, and sitemap as a visitor.\par
+Sign in with the Member account to review the dashboard, profile preferences, saved discoveries, notes, ratings, feedback, chatbot, and fan-content submission.\par
+Sign in with the Administrator account to open Admin and review content moderation, pending submissions, user management, category and FAQ management, feedback replies, and analytics.\par
+Use Sign out from the profile menu before switching between roles.\par
+\par\f1\fs28\b Main Features\b0\f0\fs21\par
+Content discovery: Category browsing with search, filters, sorting, pagination, and current-data loading states.\par
+Interactive content: Articles, character profiles, videos, audio, galleries, merchandise, releases, events, ratings, bookmarks, notes, sharing, and feedback.\par
+Member space: Profile preferences, display name, avatar URL, favorite fandoms, category interests, dashboard activity, submissions, and chatbot conversations.\par
+Events: City filter, nearby event support, map, calendar, calendar download, event highlights, and organizer ticket links.\par
+Administration: Create, edit, moderate, delete, and search content; manage users, feedback, categories, FAQs, and analytics.\par
+\par\f1\fs28\b Local Installation\b0\f0\fs21\par
+Install .NET 8 SDK, Node.js, and SQL Server.\par
+Configure connection, JWT, email, and Gemini settings through protected configuration.\par
+Run npm ci and npm run build in frontend.\par
+Apply migrations using dotnet ef database update --project FanHub.Domain --startup-project Fan-Hub.\par
+Run with dotnet run --project Fan-Hub.\par
+\par\f1\fs28\b Technology Summary\b0\f0\fs21\par
+Frontend: React and Vite. Backend: ASP.NET Core 8. Database: SQL Server. Authentication: JWT. AI assistant: Gemini API. Hosting: MonsterASP.\par
+\par\f1\fs28\b Important Notes\b0\f0\fs21\par
+Merchandise entries are showcases only. No checkout, payment, orders, or delivery functionality is included. Use licensed or permitted media links in production.\par
+\par\qc\fs16 Fan Hub Plus | Reviewer ReadMe | 2026}

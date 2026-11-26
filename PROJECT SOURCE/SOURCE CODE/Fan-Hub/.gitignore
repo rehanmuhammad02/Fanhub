@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+.vs/
+**/*.user
+**/App_Data/
+**/appsettings.Local.json
+.env
+tmp/
+artifacts/
+/Fan-Hub/wwwroot/
